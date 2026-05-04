@@ -1,0 +1,1355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A week in Málaga — 18-25 July 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f1e8;
+    --paper: #fbf8f1;
+    --ink: #1a1715;
+    --muted: #6b6259;
+    --rule: #d9d1c4;
+    --accent: #b04a26;
+    --accent-soft: #ecd9c5;
+    --moss: #4a5a3a;
+    --sea: #2f6577;
+    --sand: #efe4d2;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 80px 40px 120px; }
+  @media (max-width: 600px) { .wrap { padding: 48px 22px 80px; } }
+  h1, h2, h3, h4 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(44px, 6vw, 84px);
+    line-height: 0.95;
+    font-weight: 400;
+    font-style: italic;
+  }
+  h1 .roman { font-style: normal; }
+  h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.05; }
+  h3 { font-size: 22px; line-height: 1.2; }
+  h4 { font-size: 17px; line-height: 1.3; font-weight: 600; }
+  p { margin: 0 0 16px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+  a:hover { border-bottom-color: var(--accent); }
+  .kicker {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .lede {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--muted);
+    max-width: 720px;
+    margin: 28px 0 0;
+    font-weight: 400;
+  }
+  .divider {
+    border: 0;
+    height: 1px;
+    background: var(--rule);
+    margin: 80px 0 64px;
+  }
+  section { margin-top: 72px; }
+  section > h2 { margin-bottom: 10px; }
+  section > .section-lede {
+    color: var(--muted);
+    max-width: 720px;
+    margin: 0 0 40px;
+  }
+
+  /* Hero photo */
+  .hero-photo {
+    margin: 40px 0 0;
+    aspect-ratio: 21 / 9;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    overflow: hidden;
+    background: var(--accent-soft);
+  }
+  .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Base info */
+  .base-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 40px;
+  }
+  @media (max-width: 820px) { .base-grid { grid-template-columns: 1fr; } }
+  .base-map {
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    overflow: hidden;
+    background: var(--accent-soft);
+  }
+  .base-map iframe { width: 100%; height: 100%; border: 0; }
+  .base-facts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border-top: 1px solid var(--ink);
+  }
+  .base-facts > div {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 15px;
+    gap: 16px;
+  }
+  .base-facts .label {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 2px;
+  }
+
+  /* At a glance table */
+  .glance {
+    display: grid;
+    grid-template-columns: 70px 110px 1fr 130px;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    margin-top: 32px;
+  }
+  .glance > div {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 15px;
+  }
+  .glance > div:nth-last-child(-n+4) { border-bottom: none; }
+  .glance .head {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--ink);
+  }
+  .glance .day-n { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 500; }
+  .glance .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .glance .tag.in { background: #d9e1e6; color: var(--sea); }
+  .glance .tag.fork { background: #e4dcce; color: var(--muted); }
+  @media (max-width: 720px) {
+    .glance { grid-template-columns: 60px 90px 1fr; }
+    .glance .tag-cell { display: none; }
+  }
+
+  /* Heat strategy callout */
+  .heat-strategy {
+    margin-top: 32px;
+    padding: 28px 32px;
+    background: var(--sand);
+    border-left: 4px solid var(--accent);
+    border-radius: 2px;
+  }
+  .heat-strategy h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .heat-strategy p { font-size: 15px; margin-bottom: 8px; }
+  .heat-rhythm {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+  }
+  @media (max-width: 600px) { .heat-rhythm { grid-template-columns: 1fr; } }
+  .heat-rhythm > div {
+    padding: 12px 14px;
+    background: var(--paper);
+    border-radius: 2px;
+  }
+  .heat-rhythm .when {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  .heat-rhythm .what { font-size: 14px; line-height: 1.4; }
+
+  /* Day cards */
+  .day {
+    margin-top: 56px;
+    padding-top: 48px;
+    border-top: 1px solid var(--rule);
+  }
+  .day:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .day-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .day-n-big {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .day h3 { font-size: 32px; margin-top: 4px; }
+  .day .day-sub {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 18px;
+    margin-top: 4px;
+  }
+  .day-shape {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-top: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .day-body {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 48px;
+    margin-top: 24px;
+  }
+  @media (max-width: 820px) { .day-body { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* Photos inside day cards / activities */
+  .day-photo, .place-photo {
+    margin: 0 0 22px;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    overflow: hidden;
+    background: var(--accent-soft);
+  }
+  .day-photo img, .place-photo img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .day-plan h4 {
+    margin-top: 20px;
+    margin-bottom: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .day-plan h4:first-of-type { margin-top: 0; }
+  .day-plan p { font-size: 16px; }
+  .day-aside {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 20px 24px;
+    font-size: 14px;
+  }
+  .day-aside h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .day-aside .stat-row {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .day-aside .stat-row:last-child { border-bottom: 0; }
+  .day-aside .stat-row .k {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 2px;
+  }
+  .day-aside .heat-box {
+    margin-top: 14px;
+    padding: 14px 16px;
+    background: var(--sand);
+    border-radius: 2px;
+  }
+  .day-aside .heat-box h4 { color: var(--accent); margin-top: 0; margin-bottom: 4px; }
+
+  /* Option pair (A/B mini-panels) */
+  .option-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 6px 0 16px;
+  }
+  @media (max-width: 600px) { .option-pair { grid-template-columns: 1fr; } }
+  .option {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 16px 18px 14px;
+    position: relative;
+  }
+  .option-letter {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-family: 'Fraunces', serif;
+    font-size: 28px;
+    color: var(--accent);
+    font-style: italic;
+    line-height: 1;
+  }
+  .option-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 500;
+    margin: 0 36px 6px 0;
+    line-height: 1.2;
+  }
+  .option p { font-size: 14px; color: var(--ink); margin-bottom: 10px; line-height: 1.5; }
+  .option-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .option-pair.full {
+    grid-template-columns: 1fr;
+  }
+  .option-pair.full .option { padding: 20px 22px; }
+  .option-pair.full .option-title { font-size: 22px; }
+
+  /* Pills */
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.5;
+  }
+  .pill.cost { background: var(--accent-soft); color: var(--accent); font-variant-numeric: tabular-nums; letter-spacing: 0.04em; }
+  .pill.kid { background: #dde5d2; color: #3a4a2a; }
+  .pill.kid-fine { background: #e9dcc9; color: var(--accent); }
+  .pill.kid-stretch { background: #efd0bc; color: #6a3a1a; }
+  .pill.transit { background: #d9e1e6; color: var(--sea); font-variant-numeric: tabular-nums; }
+  .pill.skip { background: #e4dcce; color: var(--muted); }
+
+  /* Eateries grid */
+  .food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+  @media (max-width: 820px) { .food-grid { grid-template-columns: 1fr; } }
+  .food-card {
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 20px 22px;
+    background: var(--paper);
+  }
+  .food-card h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .food-card h3 {
+    font-size: 21px;
+    margin-bottom: 4px;
+  }
+  .food-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .food-card ul { margin: 0; padding: 0; list-style: none; }
+  .food-card li {
+    padding: 10px 0;
+    border-top: 1px solid var(--rule);
+    font-size: 14px;
+  }
+  .food-card li:first-child { border-top: 0; }
+  .food-card li strong { font-weight: 600; }
+  .food-card li .meta { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; line-height: 1.5; }
+  .food-card li .row { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+
+  /* Heat-pivot grid (was rain-grid) */
+  .heat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+  @media (max-width: 720px) { .heat-grid { grid-template-columns: 1fr; } }
+  .heat-card {
+    background: var(--sand);
+    padding: 24px 26px;
+    border-radius: 2px;
+  }
+  .heat-card h3 { font-size: 22px; margin-bottom: 4px; }
+  .heat-card p { font-size: 15px; margin-bottom: 10px; color: var(--muted); }
+  .heat-card .detail { font-size: 13px; color: var(--ink); margin-bottom: 0; }
+
+  /* Day-trip cards (with photos) */
+  .trip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 32px;
+  }
+  @media (max-width: 720px) { .trip-grid { grid-template-columns: 1fr; } }
+  .trip-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .trip-card .place-photo { margin: 0; aspect-ratio: 16/9; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; }
+  .trip-card .body { padding: 20px 22px; }
+  .trip-card h3 { font-size: 22px; margin-bottom: 6px; }
+  .trip-card .verdict {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .trip-card p { font-size: 14px; margin-bottom: 10px; }
+  .trip-card .row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+
+  /* Practical (book / get around) */
+  .practical {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 32px;
+  }
+  @media (max-width: 720px) { .practical { grid-template-columns: 1fr; } }
+  .practical h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .practical dl { margin: 0; font-size: 15px; }
+  .practical dt { font-weight: 600; margin-top: 12px; }
+  .practical dt:first-child { margin-top: 0; }
+  .practical dd { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+
+  /* Closing */
+  .closing {
+    margin-top: 96px;
+    padding: 48px 56px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 2px;
+  }
+  .closing h2 { color: var(--paper); font-style: italic; }
+  .closing p { color: #d9d1c4; margin-top: 16px; }
+
+  /* Photo credits footer */
+  .credits {
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .credits h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .credits ol { margin: 0; padding-left: 18px; }
+  .credits li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Itinerary · Sat 18 → Sat 25 July 2026 · For Craig, Lauren, Theo &amp; Annabel</div>
+  <h1><span class="roman">A week in</span> Málaga</h1>
+  <p class="lede">One Airbnb in the old town, four people on foot and on buses, mid-July sun that demands an early start and a long siesta. Beaches, cool indoor escapes for the worst of the heat, and food the kids will actually eat. Most days have a couple of options — pick by mood and weather.</p>
+  <figure class="hero-photo">
+    <img loading="lazy" alt="Málaga centro at dusk" src="images/larios.jpg" />
+  </figure>
+</header>
+
+<section>
+  <h2>Where you're based</h2>
+  <p class="section-lede">C. Hinestrosa 8 sits dead-centre in the old town — a five-minute walk to the cathedral, ten to the Picasso Museum, fifteen down to the beach at La Malagueta, twenty to the Mercado de Atarazanas. You can do most of the trip on foot from the door, with buses east and trains west when you want the sea further out.</p>
+  <div class="base-grid">
+    <div class="base-map">
+      <iframe loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-4.4350,36.7140,-4.4040,36.7290&amp;layer=mapnik&amp;marker=36.7220,-4.4180"></iframe>
+    </div>
+    <div class="base-facts">
+      <div><span class="label">Address</span><span>C. Hinestrosa 8, 29012 Málaga. Top of Centro Histórico, between Soho and the cathedral.</span></div>
+      <div><span class="label">Beach</span><span>Playa de la Malagueta. 15 min walk through the old town and along the port.</span></div>
+      <div><span class="label">Market</span><span>Mercado Central de Atarazanas. 8 min walk. Closed Sundays.</span></div>
+      <div><span class="label">Picasso Museum</span><span>10 min walk via Calle Granada.</span></div>
+      <div><span class="label">Bus station</span><span>Estación de Autobuses (ALSA, intercity). 20 min walk or 5 min taxi.</span></div>
+      <div><span class="label">Train station</span><span>Málaga-María Zambrano (AVE, Cercanías C1). 25 min walk or 8 min taxi.</span></div>
+      <div><span class="label">Pharmacy</span><span>Farmacia Caffarena, Calle Marqués de Larios 8. Open late, English spoken.</span></div>
+      <div><span class="label">Hospital</span><span>Hospital Regional Universitario. 24/7 A&amp;E. Dial 112 in emergency.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The week at a glance</h2>
+  <p class="section-lede">Heat-shaped throughout. Cool indoor anchor most days for the 13:00-17:00 furnace, beach in the late afternoon when the sun softens, dinner late by Spanish hours. Three days have explicit options to choose from.</p>
+  <div class="glance">
+    <div class="head">Day</div>
+    <div class="head">Date</div>
+    <div class="head">Plan</div>
+    <div class="head tag-cell">Shape</div>
+
+    <div class="day-n">Sat</div><div>18 Jul</div><div>Arrive, settle in. Slow neighbourhood walk. Sunset on Gibralfaro or tapas crawl on Calle Granada.</div><div class="tag-cell"><span class="tag">Arrive</span></div>
+    <div class="day-n">Sun</div><div>19 Jul</div><div>La Malagueta morning swim, midday rest, Picasso Museum 18:00–20:00 (free last 2 hrs Sundays).</div><div class="tag-cell"><span class="tag in">Indoor pm</span></div>
+    <div class="day-n">Mon</div><div>20 Jul</div><div>Old town indoors morning (Atarazanas / Cathedral), bus 11 east to Pedregalejo. <strong>A or B lunch.</strong></div><div class="tag-cell"><span class="tag fork">Fork</span></div>
+    <div class="day-n">Tue</div><div>21 Jul</div><div>ALSA bus to Nerja. Cuevas de Nerja first thing (cool inside), lunch in town, beach or Frigiliana.</div><div class="tag-cell"><span class="tag">Day trip</span></div>
+    <div class="day-n">Wed</div><div>22 Jul</div><div>Cercanías C1 to the Costa. <strong>A or B attraction</strong> — Sea Life Benalmádena vs Bioparc Fuengirola — then beach.</div><div class="tag-cell"><span class="tag fork">Fork</span></div>
+    <div class="day-n">Thu</div><div>23 Jul</div><div>AVE to Antequera. UNESCO dolmens (cool inside), lunch, train back. Evening Muelle Uno or hammam.</div><div class="tag-cell"><span class="tag">Day trip</span></div>
+    <div class="day-n">Fri</div><div>24 Jul</div><div>Choose-your-own. <strong>Track A "more sea"</strong> (Malagueta + Alcazaba/Gibralfaro) or <strong>track B</strong> (whatever was missed).</div><div class="tag-cell"><span class="tag fork">Fork</span></div>
+    <div class="day-n">Sat</div><div>25 Jul</div><div>Casa Aranda churros, pack, Cercanías C1 to the airport (12 min, €1.80) or fixed taxi (€25).</div><div class="tag-cell"><span class="tag">Depart</span></div>
+  </div>
+
+  <div class="heat-strategy">
+    <h3>The heat-shaped day</h3>
+    <p>Mid-July Málaga is properly hot — daily highs 30-33°C, occasional 35°C+, sea around 23°C. The city is built for this rhythm. Don't try to do midday like you would in England.</p>
+    <div class="heat-rhythm">
+      <div><div class="when">8 — 11 am</div><div class="what">Out and active. Old town walks, museums opening time, beach before it bakes.</div></div>
+      <div><div class="when">12 — 6 pm</div><div class="what">Indoors or shaded. Long lunch, museum, AC, siesta. The kids will need this even if they don't think they will.</div></div>
+      <div><div class="when">7 pm — late</div><div class="what">Out again. Beach swim, Alcazaba, dinner from 9pm Spanish-style.</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What to book</h2>
+  <p class="section-lede">Everything bookable online. Sorted by urgency. Most can wait until a few days before, but the two starred ones are worth doing from home.</p>
+  <div class="practical">
+    <div>
+      <h3>Must book ahead</h3>
+      <dl>
+        <dt>★ Cuevas de Nerja — Tue 21 Jul morning slot</dt>
+        <dd>Online tickets at cuevadenerja.es. ~€15 adult, kids cheaper. Summer slots sell out — book the 09:30 or 10:00 entry. Walk-up is unreliable.</dd>
+        <dt>★ Museo Picasso Málaga — Sun 19 Jul evening</dt>
+        <dd>Free last 2 hours every Sunday (18:00–20:00 in summer). Reserve a free timed slot at museopicassomalaga.org so you can walk straight in. Under-17s free anyway.</dd>
+        <dt>Alcazaba + Gibralfaro combined ticket</dt>
+        <dd>€5.50 combined, valid 48 hrs (do them on different days). Book at alcazabaygibralfaro.malaga.eu. Last entry 19:15 in summer.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Worth booking</h3>
+      <dl>
+        <dt>Sea Life Benalmádena <em>or</em> Bioparc Fuengirola — Wed 22 Jul</dt>
+        <dd>Pick one (see Day 5). Both ~€1 cheaper online than at the gate. Sea Life: visitsealife.com/benalmadena. Bioparc: bioparcfuengirola.es.</dd>
+        <dt>Antequera Dolmens entry — Thu 23 Jul</dt>
+        <dd>Free, but timed slots in summer at turismo.antequera.es. Open 09:00–15:00 in summer (closes early — go straight from the train). Closed Mondays.</dd>
+        <dt>One nice grown-up dinner</dt>
+        <dd>If a sitter materialises: <strong>Kaleja</strong> (1 Michelin star, Marcos Granado) or <strong>José Carlos García</strong> at the port. Both €€€ and need a couple of weeks' notice. Skip if the kids are in tow — these aren't kids-on-holiday places.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>No booking, just turn up</h3>
+      <dl>
+        <dt>El Tintero II, El Palo</dt>
+        <dd>Auction-style espetos. Turn up around 13:30 for lunch, no reservations, queue moves.</dd>
+        <dt>Casa Aranda churros</dt>
+        <dd>Walk-in breakfast. Even on busy mornings the queue clears in 10 minutes.</dd>
+        <dt>Mercado de Atarazanas counters</dt>
+        <dd>Lunchtime only, walk-in, perch at a bar.</dd>
+        <dt>Pedregalejo chiringuitos</dt>
+        <dd>Walk-up beach shacks. Lunch or sundown.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Skip / overrated</h3>
+      <dl>
+        <dt>El Pimpi for a meal</dt>
+        <dd>Banderas-linked, beautiful building, mid food. Go for one drink and a plate of jamón to take the photos, then eat properly elsewhere.</dd>
+        <dt>Anywhere on Calle Larios with a picture menu</dt>
+        <dd>Tourist-trap paella territory. Walk one street back into Soho or up Calle Granada instead.</dd>
+        <dt>Caminito del Rey</dt>
+        <dd>Considered and cut. Worth it in spring; in 33°C July heat with a 9-year-old it's a punishment. Eats a full day too.</dd>
+        <dt>Ronda by train</dt>
+        <dd>The line is suspended in 2026 (engineering works through to late 2027). Bus replacement only — and it's a long day in heat. Skip this trip.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Getting around without a car</h2>
+  <p class="section-lede">Málaga is built for this. Most days are walking + one bus or train hop. Tap a contactless card on board for buses; for trains, buy at the machine.</p>
+  <div class="practical">
+    <div>
+      <h3>EMT city buses</h3>
+      <dl>
+        <dt>Bus 11 — Centro ↔ Pedregalejo / El Palo</dt>
+        <dd>Catches it on the Alameda Principal or Paseo del Parque. ~18 min to Pedregalejo, ~25 to El Palo. €1.40 contactless. Your main artery east.</dd>
+        <dt>Bus 35 — up to Gibralfaro</dt>
+        <dd>From Paseo del Parque to the castle. Saves a sweaty climb in summer. €1.40.</dd>
+        <dt>Bus 3 — Centro ↔ Pedregalejo (alternative)</dt>
+        <dd>Slightly different route to bus 11, useful if 11 is full. Same fare.</dd>
+        <dt>Tickets</dt>
+        <dd>Contactless card or phone on the validator works. Or pay cash to driver. No need for a tourist card unless you're doing &gt;5 trips/day.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Trains</h3>
+      <dl>
+        <dt>Cercanías C1 — Málaga ↔ Aeropuerto ↔ Fuengirola</dt>
+        <dd>Suburban train. €1.80 to airport (12 min), ~€3 to Fuengirola (45 min). Every 20 min from Málaga-Centro Alameda or María Zambrano. Stops at Benalmádena-Arroyo de la Miel for Sea Life, terminates at Fuengirola for Bioparc.</dd>
+        <dt>AVE — Málaga ↔ Antequera-Santa Ana</dt>
+        <dd>High-speed, ~26 min, €9-15 booked ahead at renfe.com. Note: Antequera-Santa Ana is 15 km from town — taxi onward (~€20). Don't confuse with the slower regional Antequera-Ciudad station closer to town.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Intercity buses</h3>
+      <dl>
+        <dt>ALSA — Málaga ↔ Nerja</dt>
+        <dd>From Estación de Autobuses (María Zambrano area). 1h13m, €5-7 one way booked ahead at alsa.com. ~44 daily services, first ~06:30, last ~23:05.</dd>
+        <dt>ALSA — Nerja ↔ Frigiliana</dt>
+        <dd>Local bus from Nerja town up to the white village. ~15 min, €1.50.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Taxi &amp; Cabify</h3>
+      <dl>
+        <dt>Airport ↔ centre</dt>
+        <dd>Taxi flat range €20-25 daytime, €25-30 nights/Sundays (includes airport surcharge). Or Cercanías C1 for €1.80 if you don't have heavy luggage.</dd>
+        <dt>Cabify / Bolt</dt>
+        <dd>Both work in Málaga. Generally cheaper than taxi for short hops. Useful for late dinners home or with tired kids.</dd>
+        <dt>Heat note</dt>
+        <dd>If a 25-min walk in 33°C breaks a kid, just taxi. €5-8 for most centro hops. Not worth a meltdown.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<section>
+  <h2>Day by day</h2>
+  <p class="section-lede">Each day's plan, the cool-indoor backup if the heat wins, and where the kids should be eating. Three days have a real A/B fork — those are flagged.</p>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 1 · Saturday 18 July</div>
+        <h3>Land, settle in, walk the neighbourhood</h3>
+        <div class="day-sub">Travel day. Don't try to do anything ambitious. Find the apartment, find the supermarket, find a pint.</div>
+        <div class="day-shape">Arrive · slow afternoon · light evening</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Calle Larios at dusk" src="images/larios.jpg" />
+        </figure>
+        <h4>Arrival</h4>
+        <p>Cercanías C1 from the airport (€1.80 each, 12 min) drops you at María Zambrano or Málaga-Centro Alameda — second stop is closer to the apartment, ten-minute walk through Soho up to C. Hinestrosa. Or fixed-rate taxi €25 if you've got the cases.</p>
+        <h4>Settle in</h4>
+        <p>Drop bags. Walk the immediate streets — Calle Carretería, Plaza de la Merced (Picasso's birthplace, café terraces), down to Calle Larios for the famous shopping spine. Pop into Carrefour Express or SuperSol for the basics: water, fruit, breakfast for tomorrow.</p>
+        <h4>Evening — choose one</h4>
+        <div class="option-pair">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">Sunset on Gibralfaro</h4>
+            <p>Bus 35 from Paseo del Parque up to the castle gates. Wander the ramparts, look down on the bullring and the port. Walk down via the Alcazaba in the cool of the evening, dinner in Plaza de la Merced.</p>
+            <div class="option-meta">
+              <span class="pill cost">€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Bus 35 · 10 min</span>
+            </div>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Calle Granada tapas crawl</h4>
+            <p>Three or four small plates across Casa Lola, Uvedoble, and a peek inside El Pimpi for the building (drinks, not dinner — see Day 4 for proper dinner). Less ambitious if travel-tired.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Walk · 5 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">Airport</span><span>Cercanías C1 · 12 min · €1.80 each</span></div>
+        <div class="stat-row"><span class="k">Or taxi</span><span>~€25 fixed flat to centre</span></div>
+        <div class="stat-row"><span class="k">Shop</span><span>Carrefour Express, Calle Carretería</span></div>
+        <div class="stat-row"><span class="k">Dinner</span><span>From 9pm Spanish-style</span></div>
+        <div class="heat-box">
+          <h4>If it's still 32°C at 7pm</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">It often is. Don't push the kids. Skip the Gibralfaro climb, pick option B, and save the castle for a cooler day or early morning later in the week.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 2 · Sunday 19 July</div>
+        <h3>Beach morning, siesta, free Picasso evening</h3>
+        <div class="day-sub">First proper day. Sunday is the big Picasso win — last 2 hours of the day are free for everyone, kids included. Plan around that.</div>
+        <div class="day-shape">Beach 9-12 · siesta 13-17 · Picasso 18-20 · dinner</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Museo Picasso Málaga" src="images/picasso.jpg" />
+        </figure>
+        <h4>Morning · La Malagueta</h4>
+        <p>Walk down through Plaza de la Merced and the Paseo del Parque to the beach, fifteen minutes from the door. Coffee at one of the chiringuitos along the seafront, swim before the sun gets murderous. By 12 it'll be pushing 30°C — head back, by 13:00 you want to be indoors or under a parasol.</p>
+        <h4>Lunch &amp; siesta</h4>
+        <p>Lunch on the beach (any of the espeto chiringuitos do sardine skewers) or back near the apartment. The Mercado de Atarazanas is closed on Sundays — leave that for tomorrow. Long siesta. Don't fight it.</p>
+        <h4>Late afternoon · Picasso Museum (free 18:00–20:00)</h4>
+        <p>Walk five minutes through the old town to the Palacio de Buenavista on Calle San Agustín. The free Sunday-evening slot is the move — two hours is plenty, and 18:00 onwards is comfortably cool inside. The kids will roll their eyes but it's small enough not to break them, and the Vargas/Buenavista palace is genuinely beautiful. Reserve a free timed ticket online so you walk straight in.</p>
+        <h4>Evening</h4>
+        <p>Out of the museum at 20:00, sun setting over the Cathedral. Pick one of the squares for dinner — Plaza de la Merced, or Plaza del Obispo right by the Cathedral, both have outdoor restaurants set for kids and adults. Ice cream at Casa Mira on Calle Larios on the way home.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">Beach</span><span>Walk · 15 min from apartment</span></div>
+        <div class="stat-row"><span class="k">Picasso</span><span>Free Sun 18-20 · book free slot</span></div>
+        <div class="stat-row"><span class="k">Closed</span><span>Mercado de Atarazanas (Sundays)</span></div>
+        <div class="stat-row"><span class="k">Dinner</span><span>Plaza de la Merced or Plaza del Obispo</span></div>
+        <div class="heat-box">
+          <h4>If it's a heat-wave 35°C+</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">Skip the morning beach altogether. Spend it in the cool of the Centre Pompidou cube on the port (€9 adults, kids cheap, full AC, hour and a half), then siesta hard, Picasso evening as planned.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 3 · Monday 20 July</div>
+        <h3>Old town indoors, then bus east to Pedregalejo</h3>
+        <div class="day-sub">Market and Cathedral while it's still bearable, then bus 11 east to the city's old fishing barrio for a proper espetos lunch. <strong>A/B fork on lunch.</strong></div>
+        <div class="day-shape">Indoors 9-12 · bus 12 · lunch + beach 13-18 · home</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Mercado Central de Atarazanas, Málaga" src="images/atarazanas.jpg" />
+        </figure>
+        <h4>Morning — Mercado de Atarazanas</h4>
+        <p>Eight-minute walk from the apartment. The market opens 8am, peaks 10-12. Walk in under the famous stained-glass window, see the iberico hams hanging, the fish on ice, the olives in barrels. Order at one of the counter bars at the far end — perch standing, point at things, eat them. The kids see the show; the parents eat what the kids won't.</p>
+        <h4>If you've still got a morning</h4>
+        <p>The Cathedral (10 min walk) is the obvious indoor add-on — €8 entry, the rooftop tour is the bit worth doing if Theo's interested. Or duck into the Centre Pompidou cube on the port (8 min walk, AC blast, hour-ish, kid-friendly modern art).</p>
+        <h4>Bus 11 east to Pedregalejo / El Palo</h4>
+        <p>Catch bus 11 from the Alameda Principal — it runs along the seafront east through La Malagueta and out to Pedregalejo (~18 min) and El Palo (~25 min). Get off at whichever lunch you've picked.</p>
+        <h4>Lunch — pick one</h4>
+        <div class="option-pair">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">El Tintero II, El Palo</h4>
+            <p>The famous "auction" restaurant. Waiters circulate with plates of fish, fried squid, prawns, espetos — they shout the dish, you raise a hand if you want it. No menu, no booking, controlled chaos. The single most "kids will remember this" meal of the week.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Bus 11 · 25 min · €1.40</span>
+            </div>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Chiringuito El Merlo, Pedregalejo</h4>
+            <p>Beach-shack espetos in calmer surroundings. Sardines on skewers grilled over a wooden boat-fire on the sand, €2-3 each. Quieter, slower, easier to talk over. Walk straight onto the beach after.</p>
+            <div class="option-meta">
+              <span class="pill cost">€-€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Bus 11 · 18 min · €1.40</span>
+            </div>
+          </div>
+        </div>
+        <h4>Afternoon · Pedregalejo Paseo</h4>
+        <p>Whichever lunch you pick, the afternoon is the same. Walk the Paseo Marítimo de Pedregalejo — palm-shaded, the city's most local stretch of sea, with little fishing-boats pulled up on the sand and dozens of espeto fires. Swim at Pedregalejo or Playa de las Acacias. Ice cream at one of the heladerías on the paseo. Bus 11 home around 18:00 before everyone's done.</p>
+        <h4>Evening</h4>
+        <p>Easy night. Local dinner from the apartment, or back to one of the tapas spots near Plaza de la Merced.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">Market</span><span>Walk · 8 min · open from 8am</span></div>
+        <div class="stat-row"><span class="k">Bus east</span><span>Bus 11 from Alameda · €1.40</span></div>
+        <div class="stat-row"><span class="k">Tintero</span><span>13:00–16:00 only · turn up ~13:30</span></div>
+        <div class="stat-row"><span class="k">Beach</span><span>Pedregalejo or Acacias</span></div>
+        <div class="heat-box">
+          <h4>Midday escape if needed</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">Both lunch spots are open-air with sea breeze and parasols, so they cope with the heat better than central Málaga. If anyone's flagging, an extra long lunch with a swim between courses is the move.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 4 · Tuesday 21 July</div>
+        <h3>Nerja day trip — caves, town, white village</h3>
+        <div class="day-sub">The big day out. Caves of Nerja are perfect heat-relief — natural, cool, and the kids' clear winner of the week. Get there early, eat slow, options for the afternoon.</div>
+        <div class="day-shape">Bus 8 · caves 9-11 · lunch 13 · beach OR village 15-18 · bus home</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Cuevas de Nerja interior" src="images/nerja-caves.jpg" />
+        </figure>
+        <h4>Get there</h4>
+        <p>Walk to the Estación de Autobuses (20 min) or taxi (8 min, €8). ALSA bus to Nerja, ~1h13m, €5-7 each one-way booked ahead at alsa.com. The 08:00 or 09:00 puts you at the caves before the heat and the tour groups.</p>
+        <h4>Cuevas de Nerja</h4>
+        <p>Vast prehistoric cave system — discovered in 1959 by five teenage boys who fell through a hole — with the world's tallest natural column. Self-guided, well-lit, audio guide included, takes 60-90 minutes. A constant 15°C inside which feels otherworldly after the bus. Pre-book a 09:30 or 10:00 slot online.</p>
+        <h4>Lunch — Nerja town</h4>
+        <p>Bus from caves into Nerja town, 5 min. Walk to the Balcón de Europa (the famous viewpoint promontory). Lunch at one of the seafood places in town — Oliva is the reliable mid-range, or pick any of the chiringuitos on Burriana Beach if you fancy your toes in the sand.</p>
+        <h4>Afternoon — pick one</h4>
+        <div class="option-pair">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">Burriana Beach</h4>
+            <p>Nerja's main beach, ten-minute walk down from the Balcón. Long, soft, family-friendly with kayak and paddleboard hire. Easier and more "we're on holiday" — straight from lunch into the sea. Go straight here if anyone's beached out from yesterday already.</p>
+            <div class="option-meta">
+              <span class="pill cost">€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Walk · 10 min</span>
+            </div>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Frigiliana white village</h4>
+            <p>Local bus 15 min up into the hills. The most iconic of the Andalusian pueblos blancos — narrow alleys, white walls, painted ceramics under every doorway, miradores looking back to the sea. Cooler than the coast (it's at 300m), photogenic in the late-afternoon light. Ice cream at Heladería La Lola.</p>
+            <div class="option-meta">
+              <span class="pill cost">€-€€</span>
+              <span class="pill kid kid-fine">Kids: fine</span>
+              <span class="pill transit">Bus · 15 min · €1.50</span>
+            </div>
+          </div>
+        </div>
+        <h4>Bus home</h4>
+        <p>Last decent ALSA back is around 19:00 — don't push it later, you don't want to be eating dinner at 23:00 when everyone's wrecked. Light dinner near the apartment.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">ALSA</span><span>Málaga ↔ Nerja · 1h13m · €5-7</span></div>
+        <div class="stat-row"><span class="k">Caves</span><span>~€15 adults · book online</span></div>
+        <div class="stat-row"><span class="k">Inside</span><span>Constant 15°C · bring a layer</span></div>
+        <div class="stat-row"><span class="k">Last bus</span><span>~19:00 back to Málaga</span></div>
+        <div class="heat-box">
+          <h4>Why not Caminito del Rey instead?</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">Considered, cut. It's a 7km exposed cliff path in 33°C with a 9-year-old; the caves are a much smarter heat-shaped option and end at a beach. Caminito's a March/April trip.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 5 · Wednesday 22 July</div>
+        <h3>Cercanías down the Costa — pick an attraction, then beach</h3>
+        <div class="day-sub">Train ride down the C1 line to the Costa del Sol resorts. <strong>Big A/B fork:</strong> Sea Life Benalmádena (full AC, Annabel-friendly) vs Bioparc Fuengirola (better zoo, Theo-friendlier). One only.</div>
+        <div class="day-shape">Train 9 · attraction 10-13 · lunch · beach 15-18 · train home</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Bioparc Fuengirola" src="images/bioparc.jpg" />
+        </figure>
+        <h4>Get there</h4>
+        <p>Cercanías C1 from Málaga-Centro Alameda. Trains every 20 minutes, super easy. Tap a contactless card or buy at the machine.</p>
+        <h4>The fork — pick one</h4>
+        <div class="option-pair full">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">Sea Life Benalmádena</h4>
+            <p>Aquarium at the Puerto Marina. Sharks, rays, jellyfish, a turtle rescue tank. Full AC throughout, takes 90 minutes-ish, the kind of place that's a heat-relief day in itself. Skewed slightly younger — Annabel's day. Train to Benalmádena-Arroyo de la Miel (~20 min from Málaga), then 15-min walk down to the marina.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">C1 · 20 min · €2.05</span>
+            </div>
+            <p style="font-size: 13px; color: var(--muted); margin-top: 8px; margin-bottom: 0;">~€19.50 online, ~€22.50 at the gate. Open 10:30 onwards in summer.</p>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Bioparc Fuengirola</h4>
+            <p>Properly good zoo — built around the immersive habitat philosophy, lots of shade, gorillas, tigers, crocs, a Madagascar zone, a free-flight bird show. Bigger and more "real day out" than Sea Life. Theo's day. Train to Fuengirola (~45 min from Málaga, end of the line), then 15-min walk to the zoo.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">C1 · 45 min · €2.70</span>
+            </div>
+            <p style="font-size: 13px; color: var(--muted); margin-top: 8px; margin-bottom: 0;">€29.50 adult, €23 child online. Open from 10:00, closes 20:00-22:00 in summer.</p>
+          </div>
+        </div>
+        <h4>Lunch and beach</h4>
+        <p>Both options finish around 13:00. Lunch nearby — Bioparc has cafés on site, Sea Life is a short walk to the marina restaurants. Then peel off to a beach: <strong>Carvajal</strong> is a quiet stop on the C1 line between Benalmádena and Fuengirola — fewer Brit-resort vibes than Torremolinos, family-friendly, blue-flag, easy to step off the train into. Spend the afternoon there.</p>
+        <h4>Train home</h4>
+        <p>Catch any C1 northbound back to Málaga from late afternoon — 30-45 min depending on which station. Dinner near the apartment. Probably an early night, this is a long day.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">Train</span><span>Cercanías C1 · every 20 min</span></div>
+        <div class="stat-row"><span class="k">Sea Life</span><span>Arroyo de la Miel · 20 min</span></div>
+        <div class="stat-row"><span class="k">Bioparc</span><span>Fuengirola · 45 min</span></div>
+        <div class="stat-row"><span class="k">Beach</span><span>Carvajal — middle of the C1 line</span></div>
+        <div class="heat-box">
+          <h4>Which to pick?</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">If it's the hottest day of the week → Sea Life (full AC). If you want the bigger experience and shade is enough → Bioparc. If both kids vote, it'll be Bioparc.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 6 · Thursday 23 July</div>
+        <h3>Antequera — UNESCO dolmens by AVE</h3>
+        <div class="day-sub">High-speed train inland to a quieter, whitewashed Andalusian town with prehistoric burial chambers cooler-and-darker than any cave. Genuinely awe-inspiring, takes a morning, train back for a slow afternoon.</div>
+        <div class="day-shape">AVE 9 · dolmens 10-12 · lunch town · train back · evening Muelle Uno</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Dolmen de Menga, Antequera" src="images/dolmen.jpg" />
+        </figure>
+        <h4>Get there</h4>
+        <p>AVE from Málaga-María Zambrano to Antequera-Santa Ana. ~26 minutes, €9-15 booked ahead at renfe.com. Antequera-Santa Ana is 15 km from the town — taxi from the station rank to the dolmens (~€20, ten minutes). Worth the small faff for the speed.</p>
+        <h4>The Dolmens (Menga, Viera, El Romeral)</h4>
+        <p>Three Neolithic burial chambers, 5,000+ years old, UNESCO since 2016. The largest — Dolmen de Menga — has stones weighing up to 180 tonnes, and the entrance lines up with the Peña de los Enamorados rock formation in the distance, no other megalithic site in Europe does this. Free entry, self-guided, wonderfully cool inside (basically underground), takes 90 minutes for all three. Open until 15:00 in summer — go straight from the train.</p>
+        <h4>Lunch in Antequera town</h4>
+        <p>Taxi back into the old town (~€10). Lunch at <strong>Arte de Cozina</strong> (Andalusian slow-food, mid-range, kid-friendly), or <strong>Reina Mesón</strong> for traditional. Walk it off through the whitewashed streets, see the Alcazaba, and the Iglesia del Carmen if anyone has the energy.</p>
+        <h4>Train back</h4>
+        <p>AVE back from Antequera-Santa Ana early afternoon — aim to be at the station for a 15:30 or 16:30 train. Apartment by 17:00. Long siesta.</p>
+        <h4>Evening — pick one</h4>
+        <div class="option-pair">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">Muelle Uno + Pompidou cube + ice cream</h4>
+            <p>Walk down to the port for the evening. The Centre Pompidou cube lights up at sunset — coloured glass against the dusk is a real sight. Ice cream at Casa Mira on the way back through the centre. Easy, wholesome, all four together.</p>
+            <div class="option-meta">
+              <span class="pill cost">€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Walk · 15 min</span>
+            </div>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Hammam Al Ándalus (parents)</h4>
+            <p>If the kids are content with apartment + screens for two hours: Hammam Al Ándalus on Calle Tomás de Cózar is a proper Arab-baths experience. Booking essential, ~€45pp for the basic 75-min slot. Adults-only spa moment in the middle of a kids' holiday.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€€</span>
+              <span class="pill kid-stretch">Kids: stretch</span>
+              <span class="pill transit">Walk · 8 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">AVE</span><span>26 min · €9-15 each way</span></div>
+        <div class="stat-row"><span class="k">Station</span><span>Antequera-Santa Ana — 15 km from town</span></div>
+        <div class="stat-row"><span class="k">Taxi</span><span>~€20 station ↔ dolmens</span></div>
+        <div class="stat-row"><span class="k">Dolmens</span><span>Free · open 09:00–15:00 summer · closed Mondays</span></div>
+        <div class="stat-row"><span class="k">Inside</span><span>Cool — long sleeves help</span></div>
+        <div class="heat-box">
+          <h4>If trains feel like too much</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">This is the only "involves a real journey" day other than Nerja. If everyone's tired of buses/trains by Thursday, swap for a slow Málaga day: Alcazaba early, hammam afternoon, sunset on Gibralfaro.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 7 · Friday 24 July</div>
+        <h3>Choose-your-own — last full day</h3>
+        <div class="day-sub">Last full day. <strong>Two whole-day tracks</strong> — one for "we want more sea and Málaga", one for "we missed something and want to fix it". The week's optional encore.</div>
+        <div class="day-shape">Track A: beach + castle · Track B: museum + market</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <figure class="day-photo">
+          <img loading="lazy" alt="Alcazaba de Málaga" src="images/alcazaba.jpg" />
+        </figure>
+        <h4>Pick a track</h4>
+        <div class="option-pair full">
+          <div class="option">
+            <div class="option-letter">A</div>
+            <h4 class="option-title">Track A · "More sea + the castles we never did"</h4>
+            <p><strong>Morning:</strong> early swim at La Malagueta. <strong>Lunch:</strong> back at Mercado de Atarazanas counters (closed Sun, properly back from siesta on Fri). <strong>Late afternoon:</strong> Alcazaba — buy the €5.50 combined Alcazaba+Gibralfaro ticket (valid 48 hrs so split across days if needed). Wander the Moorish fortress in the cooler 18:00 light, watching swallows dive over the bullring below. <strong>Evening:</strong> bus 35 up to Gibralfaro for sunset over the city, dinner Plaza de la Merced.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Walk · bus 35 · 10 min</span>
+            </div>
+          </div>
+          <div class="option">
+            <div class="option-letter">B</div>
+            <h4 class="option-title">Track B · "We missed something — fix it"</h4>
+            <p><strong>Morning:</strong> Casa Aranda churros breakfast (€4 for chocolate + churros, the kid-bribe meal of the week). <strong>Late morning:</strong> whichever museum the family voted against on previous days — Carmen Thyssen (Andalusian art), Automobile + Fashion Museum (the kids' museum hidden in plain sight), or Centre Pompidou cube. <strong>Lunch:</strong> Mercado Atarazanas counters again. <strong>Afternoon:</strong> Cathedral rooftop tour if not done. <strong>Evening:</strong> Plaza del Obispo dinner.</p>
+            <div class="option-meta">
+              <span class="pill cost">€€</span>
+              <span class="pill kid">Kids: easy</span>
+              <span class="pill transit">Walk only</span>
+            </div>
+          </div>
+        </div>
+        <h4>Or hybrid it</h4>
+        <p>Nothing stops you from doing morning of Track B (churros + a museum) and afternoon of Track A (beach + Alcazaba in the evening cool). The combined ticket's 48-hour window means you can split Alcazaba and Gibralfaro across this day and the next morning.</p>
+        <h4>Last dinner</h4>
+        <p>Pick the favourite restaurant of the week and re-do it. Or save it for Casa Lola if not done. Sit somewhere with a view of the cathedral lit up.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Practical</h4>
+        <div class="stat-row"><span class="k">Alcazaba</span><span>€5.50 combined ticket · 48hr valid</span></div>
+        <div class="stat-row"><span class="k">Last entry</span><span>19:15 in summer</span></div>
+        <div class="stat-row"><span class="k">Bus 35</span><span>Paseo del Parque ↔ Gibralfaro</span></div>
+        <div class="stat-row"><span class="k">Casa Aranda</span><span>Walk · 5 min · open from 8am</span></div>
+        <div class="heat-box">
+          <h4>The single best last-evening</h4>
+          <p style="margin:0; font-size:13px; color:var(--ink);">Walk the Alcazaba ramparts at 19:00 as the heat softens. The light over the port and the bullring is the postcard everyone forgets to take. Ten minutes from the apartment, €5.50 each, kids included. Don't leave without it.</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-head">
+      <div>
+        <div class="day-n-big">Day 8 · Saturday 25 July</div>
+        <h3>Churros, pack, fly</h3>
+        <div class="day-sub">Departure day. Don't stress — the airport is twelve minutes away on the cheapest train in Spain.</div>
+        <div class="day-shape">Slow morning · airport mid-afternoon</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="day-plan">
+        <h4>Morning</h4>
+        <p>Casa Aranda churros if you didn't do it on Friday. Slow pack. One last walk through the streets that have started to feel familiar.</p>
+        <h4>To the airport</h4>
+        <p>Cercanías C1 from Málaga-Centro Alameda. €1.80 per person (kids free under 4, half-price 4-13). 12 minutes, every 20 minutes, drops you at the airport terminal. Or fixed-rate taxi €25 if luggage is heavy or you're running late.</p>
+        <h4>What to take home</h4>
+        <p>A bag of espetos-flavoured air, a kilo of jamón vacuum-packed at Mercado Atarazanas (you can take it back to the UK in checked luggage), and a couple of painted ceramics from Frigiliana if you went.</p>
+      </div>
+      <aside class="day-aside">
+        <h4>Check-out</h4>
+        <div class="stat-row"><span class="k">Airbnb</span><span>Confirm time with host</span></div>
+        <div class="stat-row"><span class="k">Train</span><span>Cercanías C1 · €1.80 · 12 min</span></div>
+        <div class="stat-row"><span class="k">Or taxi</span><span>~€25 fixed flat</span></div>
+        <div class="stat-row"><span class="k">Buy</span><span>Jamón at the market for the freezer</span></div>
+      </aside>
+    </div>
+  </article>
+</section>
+
+<hr class="divider" />
+
+<section>
+  <h2>Where to eat</h2>
+  <p class="section-lede">All within walking range or one short bus. The brief was "kids won't ruin for everyone else" — these all clear that bar. Cost: € is under €15pp, €€ is €15-30, €€€ is €30+. All have kid-tolerance flagged.</p>
+  <div class="food-grid">
+    <div class="food-card">
+      <h4>Walking distance · breakfast</h4>
+      <h3>Casa Aranda</h3>
+      <p>Calle Herrería del Rey 3. Since 1932.</p>
+      <ul>
+        <li><strong>Churros con chocolate</strong>
+          <span class="meta">The breakfast that doubles as a kid bribe. Walk-in, queue moves, perch at marble counters. €4 each, dirt cheap.</span>
+          <div class="row"><span class="pill cost">€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="food-card">
+      <h4>Walking distance · lunch</h4>
+      <h3>Mercado de Atarazanas</h3>
+      <p>The covered market. Closed Sundays.</p>
+      <ul>
+        <li><strong>Counter bars at the back</strong>
+          <span class="meta">Stand at the bar, point at things, eat them. Oysters, jamón, fried fish, prawns. The kids see the show, parents eat what kids won't. Walk-in, lunchtime only.</span>
+          <div class="row"><span class="pill cost">€-€€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="food-card">
+      <h4>Walking distance · dinner</h4>
+      <h3>Old town tapas</h3>
+      <p>Calle Granada and around.</p>
+      <ul>
+        <li><strong>Uvedoble Taberna</strong>
+          <span class="meta">Modern tapas, sit-down, small plates. Octopus, croquetas, oxtail. Adults' favourite.</span>
+          <div class="row"><span class="pill cost">€€</span><span class="pill kid kid-fine">Kids: fine</span></div>
+        </li>
+        <li><strong>Casa Lola</strong>
+          <span class="meta">Reliable contemporary tapas with bigger portions. Less hipster than Uvedoble.</span>
+          <div class="row"><span class="pill cost">€€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+        <li><strong>El Pimpi</strong>
+          <span class="meta">Banderas-linked, beautiful wisteria building. Drinks and a plate of jamón only — see the place, eat properly elsewhere.</span>
+          <div class="row"><span class="pill cost">€€</span><span class="pill kid kid-fine">Kids: fine</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="food-card">
+      <h4>Bus 11 east · lunch</h4>
+      <h3>Pedregalejo &amp; El Palo</h3>
+      <p>The fishing barrios.</p>
+      <ul>
+        <li><strong>El Tintero II, El Palo</strong>
+          <span class="meta">Auction-style — waiters circulate, shout the dish, you raise a hand. Chaotic, brilliant, kids love it. 13:00–16:00, no booking.</span>
+          <div class="row"><span class="pill cost">€€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+        <li><strong>Chiringuito El Merlo, Pedregalejo</strong>
+          <span class="meta">Beach-shack espetos. Sardines on skewers grilled over a wooden boat-fire on the sand. €2-3 a skewer. Calmer than Tintero.</span>
+          <div class="row"><span class="pill cost">€-€€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="food-card">
+      <h4>Walking distance · ice cream</h4>
+      <h3>Sweet stops</h3>
+      <p>Daily essentials.</p>
+      <ul>
+        <li><strong>Casa Mira</strong>
+          <span class="meta">Calle Larios 5. Since 1890. Turrón, polos and proper Málaga ice cream. The post-dinner ritual.</span>
+          <div class="row"><span class="pill cost">€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+        <li><strong>Heladería Casa Mira (second branch)</strong>
+          <span class="meta">If the Larios queue is silly, the second branch on Calle Marqués de Larios is faster.</span>
+          <div class="row"><span class="pill cost">€</span><span class="pill kid">Kids: easy</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="food-card">
+      <h4>If a sitter materialises · €€€</h4>
+      <h3>Adults-only night</h3>
+      <p>Booking required, not for kids.</p>
+      <ul>
+        <li><strong>Kaleja</strong>
+          <span class="meta">Calle Marcos Granado. 1 Michelin star, Marcos Granado. Tasting menu only, 2-3 hours, book weeks ahead.</span>
+          <div class="row"><span class="pill cost">€€€</span><span class="pill kid-stretch">Kids: stretch</span></div>
+        </li>
+        <li><strong>José Carlos García</strong>
+          <span class="meta">Muelle Uno port. 1 Michelin star, harbour view, slightly more relaxed than Kaleja.</span>
+          <div class="row"><span class="pill cost">€€€</span><span class="pill kid-stretch">Kids: stretch</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<section>
+  <h2>If it's too hot</h2>
+  <p class="section-lede">Indoor pivots for whichever day the heat properly wins. AC, history, a cool gallery, a long lunch. All within 10 minutes of the apartment unless flagged.</p>
+  <div class="heat-grid">
+    <div class="heat-card">
+      <h3>Centre Pompidou Málaga (the cube)</h3>
+      <p>The colourful glass cube on Muelle Uno. Modern art branch of Paris. Compact, well-curated, full AC, 90 minutes is plenty. Confirmed open through 2034.</p>
+      <p class="detail">Walk · 10 min · ~€9 adult · kids cheap or free.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Museo Automovilístico y de la Moda</h3>
+      <p>Hidden gem. 100+ vintage cars paired with haute-couture mannequins from the same era. Bizarre and brilliant. Theo's day. Bigger and cooler than expected.</p>
+      <p class="detail">Cercanías C1 to La Princesa or 15-min taxi · €10 adult · €5 child.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Museo Carmen Thyssen</h3>
+      <p>Andalusian painting in a 16th-century Mudéjar palace. Smaller than Picasso, the kids will move through it faster, the building itself is a treat.</p>
+      <p class="detail">Walk · 8 min · ~€10 adult · under-18s free.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Cathedral rooftop tour</h3>
+      <p>Climbing onto the cathedral roof for views over the old town and out to the port. Indoor on the way up, breeze on top, definitely a Theo win. Book a guided slot online.</p>
+      <p class="detail">Walk · 5 min · ~€10 adult · €5 child.</p>
+    </div>
+    <div class="heat-card">
+      <h3>MIMMA — Music Museum</h3>
+      <p>Interactive instruments museum — most exhibits you can play. Easy 60-90 min indoors, kid-magnet. Underrated.</p>
+      <p class="detail">Walk · 5 min · ~€7 adult · €4 child.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Long indoor lunch + siesta</h3>
+      <p>The proper Spanish answer to a heatwave. Pick the most-AC restaurant on Calle Granada (Casa Lola is the most reliable for this), order a long boozy lunch with the kids on Cokes, walk home, lie down for two hours. Resume at 18:00.</p>
+      <p class="detail">No bookings, no fuss.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<section>
+  <h2>Day trips by transit</h2>
+  <p class="section-lede">Already covered above as the Tuesday and Thursday plans, but here's the wider menu in one place. All accessible without a hire car.</p>
+  <div class="trip-grid">
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Cuevas de Nerja" src="images/nerja-caves.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Nerja &amp; Frigiliana</h3>
+        <div class="verdict">The clear winner. The Tuesday day trip.</div>
+        <p>ALSA bus from Málaga (1h13m, €5-7). Caves, Balcón de Europa viewpoint, Burriana Beach, optional bus up to Frigiliana white village.</p>
+        <div class="row"><span class="pill cost">€€</span><span class="pill kid">Kids: easy</span><span class="pill transit">Bus · 1h13m</span></div>
+      </div>
+    </div>
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Dolmen de Menga, Antequera" src="images/dolmen.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Antequera dolmens</h3>
+        <div class="verdict">The Thursday day. UNESCO, free, awe-inspiring.</div>
+        <p>AVE high-speed (~26 min, €9-15) to Antequera-Santa Ana, taxi to dolmens. Three Neolithic burial chambers, biggest stones in the world for this period.</p>
+        <div class="row"><span class="pill cost">€€</span><span class="pill kid kid-fine">Kids: fine</span><span class="pill transit">AVE · 26 min</span></div>
+      </div>
+    </div>
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Bioparc Fuengirola" src="images/bioparc.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Bioparc Fuengirola or Sea Life</h3>
+        <div class="verdict">The Wednesday day. Pick one.</div>
+        <p>Cercanías C1 down the coast. Bioparc is the better zoo (€29.50, immersive habitats), Sea Life is cooler indoor relief (€19.50, AC). Pair with a beach at Carvajal.</p>
+        <div class="row"><span class="pill cost">€€-€€€</span><span class="pill kid">Kids: easy</span><span class="pill transit">C1 · 20-45 min</span></div>
+      </div>
+    </div>
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Frigiliana white village" src="images/frigiliana.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Frigiliana on its own</h3>
+        <div class="verdict">If Nerja's caves don't appeal — though usually they do.</div>
+        <p>Combine with Nerja (Tuesday) or do as its own half-day from Nerja. The most Instagrammable of the pueblos blancos. 300m altitude — cooler than the coast.</p>
+        <div class="row"><span class="pill cost">€</span><span class="pill kid kid-fine">Kids: fine</span><span class="pill transit">Bus · 1h30m</span></div>
+      </div>
+    </div>
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Caminito del Rey" src="images/caminito.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Caminito del Rey</h3>
+        <div class="verdict">Considered, cut. Famous cliff walkway.</div>
+        <p>7km exposed cliff path, 3 hours total, age 8+ minimum. Stunning in spring, brutal in 33°C July with a 9-year-old. Save for a March/April trip without kids.</p>
+        <div class="row"><span class="pill skip">Skip this trip</span></div>
+      </div>
+    </div>
+    <div class="trip-card">
+      <figure class="place-photo">
+        <img loading="lazy" alt="Muelle Uno, Málaga port" src="images/muelle-uno.jpg" />
+      </figure>
+      <div class="body">
+        <h3>Ronda</h3>
+        <div class="verdict">Iconic — but skip this trip.</div>
+        <p>The famous gorge town. Train line is suspended through 2027 for engineering works — the alternative is a long bus, hot, and eats a full day. Worth a return visit when the train's running.</p>
+        <div class="row"><span class="pill skip">Skip this trip</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closing">
+  <h2>One last thing</h2>
+  <p>Mid-July Málaga rewards the family that respects the heat. Out before 11, a real siesta, out again at 7 — that's the rhythm everything else hangs from. Most days have a fork in them so you can read the kids' energy and pick the easier path. The Picasso Sunday-evening freebie, El Tintero on the Monday, and the Alcazaba walls on Friday at sunset are the three things you'll remember a year later.</p>
+  <p>Have a great week. — L.</p>
+</div>
+
+<div class="credits">
+  <h3>Photo credits</h3>
+  <ol>
+    <li>Calle Larios at dusk — Julover, CC0 (public domain), via Wikimedia Commons</li>
+    <li>Museo Picasso Málaga — Llecco, CC BY-SA 3.0, via Wikimedia Commons</li>
+    <li>Mercado Central de Atarazanas — Bikeventures-manu, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Cuevas de Nerja interior — Luis Garcia Fernandez (Luisgar), CC BY-SA 3.0 ES, via Wikimedia Commons</li>
+    <li>Bioparc Fuengirola — Zarateman, CC0 (public domain), via Wikimedia Commons</li>
+    <li>Dolmen de Menga, Antequera — Grez, CC BY-SA 3.0, via Wikimedia Commons</li>
+    <li>Alcazaba de Málaga — José Luis Parra Olmo, CC BY-SA 3.0 ES, via Wikimedia Commons</li>
+    <li>Frigiliana panorama — Aqwis, CC BY-SA 3.0, via Wikimedia Commons</li>
+    <li>Caminito del Rey — Diego Delso, CC BY-SA 4.0, via Wikimedia Commons</li>
+    <li>Muelle Uno, Málaga port — Danielmlg86, CC BY-SA 3.0 ES, via Wikimedia Commons</li>
+  </ol>
+</div>
+
+</div>
+</body>
+</html>
